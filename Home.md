@@ -133,6 +133,7 @@ List of possible options are described in the following table:
 | shrinkToFit       | Shring to fit to page. Available values 0 or 1. |
 | numCopies         | Number of copies.                               |
 | outputFormat      | Define Output Fiormat when printing to file. Available values are *kOutputFormatNative*, *kOutputFormatPS*, *kOutputFormatPDF* [FIXME] |
+| printToFile       | Set print to file `toFileName`. Available values 0 or 1. (from v0.9.5.4) |
 | toFileName        | Name and path of output file. See *outputFormat* [FIXME] |
 | paperData         | Numeric value of paper size definition on Windows platform. See [Windows Paper Sizes](http://msdn.microsoft.com/en-us/library/dd319099%28v=vs.85%29.aspx) |
 | paperName         | Name of the paper for Unix Platfom. It seems that is some like [GtkPaperSize](http://library.gnome.org/devel/gtk/2.21/gtk-GtkPaperSize.html). |
